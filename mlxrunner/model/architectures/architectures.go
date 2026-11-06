@@ -1,6 +1,7 @@
 package architectures
 
 import (
+	_ "github.com/yurivict/ollama/mlxrunner/model/autotrustdecision"
 	_ "github.com/yurivict/ollama/mlxrunner/model/clef"
 	_ "github.com/yurivict/ollama/mlxrunner/model/cohere2_moe"
 	_ "github.com/yurivict/ollama/mlxrunner/model/d1"
