@@ -23,5 +23,6 @@ import (
 	_ "github.com/yurivict/ollama/mlxrunner/model/qwen3_5"
 	_ "github.com/yurivict/ollama/mlxrunner/model/qwen3_5_moe"
 	_ "github.com/yurivict/ollama/mlxrunner/model/qwen4_exp"
+	_ "github.com/yurivict/ollama/mlxrunner/model/ripple"
 	_ "github.com/yurivict/ollama/mlxrunner/model/strands"
 )
