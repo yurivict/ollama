@@ -18,6 +18,7 @@ import (
 	_ "github.com/yurivict/ollama/mlxrunner/model/laya"
 	_ "github.com/yurivict/ollama/mlxrunner/model/lfm3"
 	_ "github.com/yurivict/ollama/mlxrunner/model/llama"
+	_ "github.com/yurivict/ollama/mlxrunner/model/molmo3"
 	_ "github.com/yurivict/ollama/mlxrunner/model/nemotron_h"
 	_ "github.com/yurivict/ollama/mlxrunner/model/phonon"
 	_ "github.com/yurivict/ollama/mlxrunner/model/qwen3"
