@@ -6,6 +6,7 @@ import (
 	_ "github.com/yurivict/ollama/mlxrunner/model/cohere2_moe"
 	_ "github.com/yurivict/ollama/mlxrunner/model/d1"
 	_ "github.com/yurivict/ollama/mlxrunner/model/decisionqwen"
+	_ "github.com/yurivict/ollama/mlxrunner/model/deepseek_v41"
 	_ "github.com/yurivict/ollama/mlxrunner/model/dflash"
 	_ "github.com/yurivict/ollama/mlxrunner/model/flint"
 	_ "github.com/yurivict/ollama/mlxrunner/model/gemma4"
