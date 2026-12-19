@@ -27,6 +27,7 @@ import (
 	"github.com/yurivict/ollama/envconfig"
 	"github.com/yurivict/ollama/format"
 	"github.com/yurivict/ollama/llm"
+	"github.com/yurivict/ollama/logutil"
 	"github.com/yurivict/ollama/manifest"
 	"github.com/yurivict/ollama/ml"
 	"github.com/yurivict/ollama/mlx"
@@ -285,7 +286,8 @@ func (c *Client) Completion(ctx context.Context, req llm.CompletionRequest, fn f
 	for scanner.Scan() {
 		var raw CompletionResponse
 		if err := json.Unmarshal(scanner.Bytes(), &raw); err != nil {
-			slog.Debug("mlx response parse error", "error", err, "line", string(scanner.Bytes()))
+			slog.Debug("mlx response parse error", "error", err)
+			logutil.Trace("mlx response parse error", "line", string(scanner.Bytes()))
 			continue
 		}
 
