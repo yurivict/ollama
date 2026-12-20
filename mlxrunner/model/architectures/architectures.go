@@ -21,6 +21,7 @@ import (
 	_ "github.com/yurivict/ollama/mlxrunner/model/lfm3"
 	_ "github.com/yurivict/ollama/mlxrunner/model/llama"
 	_ "github.com/yurivict/ollama/mlxrunner/model/molmo3"
+	_ "github.com/yurivict/ollama/mlxrunner/model/nemochonk"
 	_ "github.com/yurivict/ollama/mlxrunner/model/nemotron_h"
 	_ "github.com/yurivict/ollama/mlxrunner/model/nemotrondecision"
 	_ "github.com/yurivict/ollama/mlxrunner/model/phonon"
