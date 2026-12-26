@@ -3,12 +3,24 @@ package tui
 import (
 	"fmt"
 	"slices"
+	"strings"
+	"unicode"
 
 	tea "github.com/charmbracelet/bubbletea"
 	"github.com/charmbracelet/lipgloss"
 	"github.com/yurivict/ollama/cmd/launch"
 	"github.com/yurivict/ollama/version"
 )
+
+// TerminalText preserves line breaks and tabs while replacing untrusted terminal controls.
+func TerminalText(s string) string {
+	return strings.Map(func(r rune) rune {
+		if r != '\n' && r != '\t' && unicode.IsControl(r) {
+			return '�'
+		}
+		return r
+	}, s)
+}
 
 var (
 	versionStyle = lipgloss.NewStyle().
